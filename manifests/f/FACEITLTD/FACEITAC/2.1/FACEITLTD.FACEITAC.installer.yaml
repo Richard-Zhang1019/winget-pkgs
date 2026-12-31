@@ -1,4 +1,4 @@
-# Automatically updated by the winget bot at 2026/Nov/04
+# Automatically updated by the winget bot at 2026/Dec/30
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: FACEITLTD.FACEITAC
@@ -16,6 +16,6 @@ UpgradeBehavior: install
 Installers:
 - Architecture: x64
   InstallerUrl: https://anticheat-client.faceit-cdn.net/FACEITInstaller_64.exe
-  InstallerSha256: 77ACE137B21ABD3B714E7B25FFE8EB44361BE26A0F49326287C6AA508D06B77F
+  InstallerSha256: 47CA1E7232E74EF125CFE77BD82227F84DDAA69347747E81E5DDC6944D4AE8BA
 ManifestType: installer
 ManifestVersion: 1.28.0
